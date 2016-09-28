@@ -8,7 +8,7 @@
 <br>**Solution**<br>
 Check list below
 * You Application extends _MvpApplcation_ or invokes `MvpFacade.init()` at its `onCreate` method
-* Your Application is added at `AndroidManifest.xml`
+* Your Application is added at `AndroidManifest.xml`<br><br>
 
 ***
 
