@@ -2,13 +2,25 @@
 <br>**Solution**<br>android-apt 1.8 needs in JDK 1.8. You can tell gradlew to use specific version of JDK by setting it up in gradle.properties or by adding parameter to the terminal command like:
 `gradlew -Dorg.gradle.java.home="path_to_jdk_home" assembleDebug `<br><br>
 
-
-
 ***
-
 
 **Problem** <br>Presenter annotated `@InjectPresenter` is always null.<br>
 <br>**Solution**<br>
 Check list below
 * You Application extends _MvpApplcation_ or invokes `MvpFacade.init()` at its `onCreate` method
 * Your Application is added at `AndroidManifest.xml`
+
+***
+
+**Problem** <br>Gradle log warning: `Warning:Ignoring Android API artifact com.google.android:android:4.0.1.2 for debug`<br>
+<br>**Solution**<br>
+Exclude `com.google.android` from dependency:
+```
+compile ('com.arello-mobile:moxy:0.5.4'){
+    exclude group: 'com.google.android'
+}
+compile ('com.arello-mobile:moxy-android:0.5.4'){
+    exclude group: 'com.google.android'
+}
+apt 'com.arello-mobile:moxy-compiler:0.5.4'
+```
