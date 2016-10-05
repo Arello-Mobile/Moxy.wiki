@@ -13,7 +13,7 @@ But when you want to allow View recreates, then you should decide, where will be
 1. Presenter should be exists regardless of View lifecycle state.
 1. Recreated View should use same Presenter instance that be used before recreate.
 1. View should show actual state of UI-logic(of Presenter) at each moment, no depends on attach moment to Presenter.
-1. **No boilerplate code!**
+1. **No boilerplate code for these requirements!**
 
 These are the primary requirements to Moxy. And it makes them perfectly =)
 
