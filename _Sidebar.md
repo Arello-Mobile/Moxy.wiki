@@ -1,2 +1,0 @@
-* [Causes of Moxy](https://github.com/Arello-Mobile/Moxy/wiki/Causes-of-Moxy)
-* [FAQ](https://github.com/Arello-Mobile/Moxy/wiki/FAQ)
