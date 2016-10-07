@@ -1,4 +1,5 @@
 * [Home](https://github.com/Arello-Mobile/Moxy/wiki)
 * [Causes of Moxy](https://github.com/Arello-Mobile/Moxy/wiki/Causes-of-Moxy)
+* [Getting started](https://github.com/Arello-Mobile/Moxy/wiki/Getting-started)
 * [FAQ](https://github.com/Arello-Mobile/Moxy/wiki/FAQ)
 * [Changelog](https://github.com/Arello-Mobile/Moxy/releases)
