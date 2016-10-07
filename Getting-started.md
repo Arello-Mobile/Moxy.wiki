@@ -19,14 +19,14 @@ Compiler will be generate code:
 These modules enough to remove boilerplate code.
 
 Secondly, for additional base view classes `MvpActivity` and `MvpFragment` add this:
-```
+```groovy
 dependencies {
   ...
   compile 'com.arello-mobile:moxy-android:1.0.1'
 }
 ```
 If you planing to use AppCompat, then you can use `MvpAppCompatActivity` and `MvpAppCompatFragment`. For this add `moxy-app-compat` module instead of `moxy-android`:
-```
+```groovy
 dependencies {
   ...
   compile 'com.arello-mobile:moxy-app-compat:1.0.1'
