@@ -46,6 +46,7 @@ This allow _Presenter_ to know, what _View_ can do.
 
 ### Create _Presenter_
 ```java
+@InjectViewState
 public class HelloWorldPresenter extends MvpPresenter<HelloWorldView> {
 	public HelloWorldPresenter() {
 		getViewState().showMessage(R.string.hello_world);
