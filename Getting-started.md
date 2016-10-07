@@ -53,7 +53,7 @@ public class HelloWorldPresenter extends MvpPresenter<HelloWorldView> {
 	}
 }
 ```
-Here we determine that `Presenter` will be work with`HelloWorldView`. And that _Presenter_ sends _Command_ `showMessage` ASAP.
+Here we determine that `Presenter` will be work with`HelloWorldView`. And that _Presenter_ sends _Command_ `showMessage` ASAP. Also, `@InjectViewState` will **generate** _ViewState_-class for `HelloWorldView`, will **create** new instance of this _ViewState_ and will **inject** this instance to _Presenter_. And then you can don't worry about nullability of `getViewState()` – it's always not-null.
 
 ### Implementation of _View_
 ```java
