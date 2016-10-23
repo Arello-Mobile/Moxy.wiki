@@ -15,7 +15,7 @@ You can use both or one of these annotations in some place. Sometimes you want o
 
 Firstly, presenters stored in map of `tag`→`presenter instance`. Each time when called `MvpDelegate.onCreate()`, `MvpDelegate` ask this storage to get presenter for each `@InjectPresenter` field by tag. In case this storage doesn't contains presenter with required tag, it will create presenter and then will be store it with tag and will set it to `@InjectPresenter` field.
 
-`@ProvidePresenterTag` method will be called each time when `MvpDelegate.onCreate()` will be called. `@ProvidePresenter` metho will be called from `MvpDelegate.onCreate()`, but only in case if `PresenterStore` will not contains presenter with required tag.
+`@ProvidePresenterTag` method will be called each time when `MvpDelegate.onCreate()` will be called. `@ProvidePresenter` method will be called from `MvpDelegate.onCreate()`, but only in case if `PresenterStore` will not contains presenter with required tag.
 
 ##Examples
 
