@@ -2,15 +2,13 @@
 `Presenter.getViewState()` always is null.<br />
 <br>
 **Solution**<br>
-Check your Presenter is annotated with @InjectViewState. If you don't want this annotation, then set ViewState manually using Presenter.setViewState().<br>
+Check your Presenter is annotated with `@InjectViewState`. If you don't want this annotation, then set ViewState manually using `MvpPresenter<View extends MvpView>.setViewState(MvpViewState<View>)`.<br>
 <br>
 ***
 
 **Problem** <br>Presenter annotated `@InjectPresenter` is always null.<br>
 <br>**Solution**<br>
-Check list below
-* You Application extends _MvpApplcation_ or invokes `MvpFacade.init()` at its `onCreate` method
-* Your Application is added at `AndroidManifest.xml`<br><br>
+Check class that contains it's field are call `MvpDelegate` methods. `MvpDelegate.onCreate(Bundle)` is required for 
 
 ***
 
