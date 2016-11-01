@@ -58,4 +58,6 @@ public interface HelloWorldView extends MvpView {
 }
 ```
 
-<script src="https://gist.github.com/senneco/70bbb1ed4fa5e3b1f01eb7e201080786.js"></script>
+<details><summary>Screen video capture</summary>
+![](https://habrastorage.org/files/20e/382/b9e/20e382b9e387419fa9bc30f57ee09eb6.gif)
+</details>
