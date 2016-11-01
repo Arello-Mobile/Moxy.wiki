@@ -3,7 +3,8 @@
 * [Getting started](https://github.com/Arello-Mobile/Moxy/wiki/Getting-started)
 * How to's
     <details><summary>Base issues</summary>
-    &nbsp;&nbsp;&nbsp;●&nbsp;&nbsp;&nbsp;[Simple async](https://github.com/Arello-Mobile/Moxy/wiki/Simple-Async)</details>
+    &nbsp;&nbsp;&nbsp;●&nbsp;&nbsp;&nbsp;[Simple async](https://github.com/Arello-Mobile/Moxy/wiki/Simple-Async)<br />
+    &nbsp;&nbsp;&nbsp;●&nbsp;&nbsp;&nbsp;[Simple async with timer](https://github.com/Arello-Mobile/Moxy/wiki/Simple-Async-wtih-Timer)</details>
 * Components
 * [Provides Presenter and its Tag](https://github.com/Arello-Mobile/Moxy/wiki/Provides-Presenter-and-its-Tag)
 * [FAQ](https://github.com/Arello-Mobile/Moxy/wiki/FAQ)
