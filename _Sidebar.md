@@ -4,8 +4,8 @@
 * How to's
     <details><summary>Base issues</summary>
     &nbsp;&nbsp;&nbsp;●&nbsp;&nbsp;&nbsp;[Simple async](https://github.com/Arello-Mobile/Moxy/wiki/Simple-Async)<br />
-    &nbsp;&nbsp;&nbsp;●&nbsp;&nbsp;&nbsp;[Simple async with timer](https://github.com/Arello-Mobile/Moxy/wiki/Simple-Async-with-Timer)<br />
-    &nbsp;&nbsp;&nbsp;●&nbsp;&nbsp;&nbsp;[Simple async with timer](https://github.com/Arello-Mobile/Moxy/wiki/Simple-Async-with-AlertDialog)</details>
+    &nbsp;&nbsp;&nbsp;●&nbsp;&nbsp;&nbsp;[Async with timer](https://github.com/Arello-Mobile/Moxy/wiki/Simple-Async-with-Timer)<br />
+    &nbsp;&nbsp;&nbsp;●&nbsp;&nbsp;&nbsp;[Async with AlertDialog](https://github.com/Arello-Mobile/Moxy/wiki/Simple-Async-with-AlertDialog)</details>
 * Components
     * [Provides Presenter and its Tag](https://github.com/Arello-Mobile/Moxy/wiki/Provides-Presenter-and-its-Tag)
 * [Moxy & Kotlin](https://github.com/Arello-Mobile/Moxy/wiki/Moxy-and-Kotlin)
