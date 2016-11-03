@@ -94,3 +94,7 @@ public interface HelloWorldView extends MvpView {
 	void showMessage(int message);
 }
 ```
+
+<details><summary>Screen video capture</summary>
+![](https://habrastorage.org/files/966/b76/0bc/966b760bc35840eb89f86d707aaeaeff.gif)
+</details>
