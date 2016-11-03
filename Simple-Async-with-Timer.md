@@ -96,5 +96,5 @@ public interface HelloWorldView extends MvpView {
 ```
 
 <details><summary>Screen video capture</summary>
-![](https://habrastorage.org/files/966/b76/0bc/966b760bc35840eb89f86d707aaeaeff.gif)
+![](https://habrastorage.org/files/2f6/2dd/07f/2f62dd07f60c48018e92661ad9ab4a2e.gif)
 </details>
