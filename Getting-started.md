@@ -4,8 +4,8 @@ Firstly, add base Moxy module and compiler module in dependencies:
 ```groovy
 dependencies {
   ...
-  compile 'com.arello-mobile:moxy:1.0.1'
-  provided 'com.arello-mobile:moxy-compiler:1.0.1'
+  compile 'com.arello-mobile:moxy:1.1.2'
+  provided 'com.arello-mobile:moxy-compiler:1.1.2'
 }
 ```
 
@@ -22,14 +22,14 @@ Secondly, for additional base view classes `MvpActivity` and `MvpFragment` add t
 ```groovy
 dependencies {
   ...
-  compile 'com.arello-mobile:moxy-android:1.0.1'
+  compile 'com.arello-mobile:moxy-android:1.1.2'
 }
 ```
 If you planing to use AppCompat, then you can use `MvpAppCompatActivity` and `MvpAppCompatFragment`. For this add `moxy-app-compat` module instead of `moxy-android`:
 ```groovy
 dependencies {
   ...
-  compile 'com.arello-mobile:moxy-app-compat:1.0.1'
+  compile 'com.arello-mobile:moxy-app-compat:1.1.2'
 }
 ```
 
