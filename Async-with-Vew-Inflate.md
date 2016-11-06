@@ -96,6 +96,7 @@ public class HelloWorldPresenter extends MvpPresenter<HelloWorldView> {
 }
 ```
 <br />
+HelloWorldView.java:
 ```java
 @StateStrategyType(AddToEndSingleStrategy.class)
 public interface HelloWorldView extends MvpView {
