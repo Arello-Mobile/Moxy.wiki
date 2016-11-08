@@ -1,7 +1,7 @@
 * [Home](https://github.com/Arello-Mobile/Moxy/wiki)
 * [Causes of Moxy](https://github.com/Arello-Mobile/Moxy/wiki/Causes-of-Moxy)
 * [Getting started](https://github.com/Arello-Mobile/Moxy/wiki/Getting-started)
-* How tos
+* How to's
     * [Simple async](https://github.com/Arello-Mobile/Moxy/wiki/Simple-Async)
     * [Async with timer](https://github.com/Arello-Mobile/Moxy/wiki/Simple-Async-with-Timer)
     * [Async with AlertDialog](https://github.com/Arello-Mobile/Moxy/wiki/Simple-Async-with-AlertDialog)
