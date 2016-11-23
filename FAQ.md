@@ -8,7 +8,7 @@ Check your Presenter is annotated with `@InjectViewState`. If you don't want thi
 
 **Problem** <br>Presenter annotated `@InjectPresenter` is always null.<br>
 <br>**Solution**<br>
-Check class that contains it's field are call `MvpDelegate` methods. `MvpDelegate.onCreate(Bundle)` is required for 
+Check class, that contains it's field, calls `MvpDelegate` methods. `MvpDelegate.onCreate(Bundle)` is required for presenter injection.
 
 ***
 
