@@ -9,6 +9,7 @@
     * [CustomView as MvpView](https://github.com/Arello-Mobile/Moxy/wiki/CustomView-as-MvpView)
     * [Custom Presenter constuructor](https://github.com/Arello-Mobile/Moxy/wiki/Custom-Presenter-constuructor)
 * Components
+    * [View State Strategy](https://github.com/Arello-Mobile/Moxy/wiki/View-commands-state-strategy)
     * [Provides Presenter and its Tag](https://github.com/Arello-Mobile/Moxy/wiki/Provides-Presenter-and-its-Tag)
 * [Moxy & Kotlin](https://github.com/Arello-Mobile/Moxy/wiki/Moxy-and-Kotlin)
 * [FAQ](https://github.com/Arello-Mobile/Moxy/wiki/FAQ)
