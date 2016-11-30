@@ -2,8 +2,10 @@
 `Presenter.getViewState()` always is null.<br />
 <br>
 **Solution**<br>
-Check your Presenter is annotated with `@InjectViewState`. If you don't want this annotation, then set ViewState manually using `MvpPresenter<View extends MvpView>.setViewState(MvpViewState<View>)`.<br>
-<br>
+* Check your Presenter is annotated with `@InjectViewState`. If you don't want this annotation, then set ViewState manually using `MvpPresenter<View extends MvpView>.setViewState(MvpViewState<View>)`.<br>
+* Check Presenter has public default constructor<br>
+* Check Annotation Processor is enabled 
+
 ***
 
 **Problem** <br>Presenter annotated `@InjectPresenter` is always null.<br>
