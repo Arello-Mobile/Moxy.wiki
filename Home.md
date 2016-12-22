@@ -26,6 +26,7 @@ What's happened here:
 
 [_RU_] [Moxy — реализация MVP под Android с щепоткой магии](https://habrahabr.ru/post/276189/)<br />
 [_RU_] [Moxy. Из чего состоит и как этим пользоваться (youtube)](https://www.youtube.com/watch?v=KZ0j2K9VAf8)<br />
+[_RU_] [Moxy. Как правильно пользоваться? (youtube)](https://www.youtube.com/watch?v=KoYX-6CYi3Q)<br />
 [_RU_] [MVP на стероидах: заставляем робота писать код за вас](https://habrahabr.ru/company/redmadrobot/blog/305798/)<br />
 [_RU_] [Moxy. Из чего состоит и как этим пользоваться (slideshare)](http://www.slideshare.net/YuriShmakov/moxy)<br />
 [_RU_] [MVP, Moxy. Как правильно пользоваться (slideshare)](http://www.slideshare.net/YuriShmakov/mvp-moxy)<br />
