@@ -12,5 +12,6 @@
     * [View State Strategy](https://github.com/Arello-Mobile/Moxy/wiki/View-commands-state-strategy)
     * [Provides Presenter and its Tag](https://github.com/Arello-Mobile/Moxy/wiki/Provides-Presenter-and-its-Tag)
 * [Moxy & Kotlin](https://github.com/Arello-Mobile/Moxy/wiki/Moxy-and-Kotlin)
+* [Android Studio Templates](https://github.com/Arello-Mobile/Moxy/wiki/Android-Studio-Templates)
 * [FAQ](https://github.com/Arello-Mobile/Moxy/wiki/FAQ)
 * [Changelog](https://github.com/Arello-Mobile/Moxy/releases)
