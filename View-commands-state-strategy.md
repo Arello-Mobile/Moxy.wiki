@@ -30,3 +30,7 @@ Currently Moxy contains few strategies. But you can create your own if you want.
 
 [SkipStrategy](https://github.com/Arello-Mobile/Moxy/blob/master/moxy/src/main/java/com/arellomobile/mvp/viewstate/strategy/SkipStrategy.java) :
 > Command will not be put in commands queue.
+
+##Usages example
+
+You can find some examples in `github-sample`, like [this](https://github.com/Arello-Mobile/Moxy/blob/master/sample-github/src/main/java/com/arellomobile/mvp/sample/github/mvp/views/SignInView.java).
