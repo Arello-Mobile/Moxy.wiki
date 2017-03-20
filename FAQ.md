@@ -33,3 +33,9 @@ compile ('com.arello-mobile:moxy-android:0.5.4'){
 }
 apt 'com.arello-mobile:moxy-compiler:0.5.4'
 ```
+
+***
+
+**Problem** <br>Need to use `@InjectPresenter` inside `ViewHolder` of `RecyclerView`<br>
+<br>**Solution**<br>
+See [these gist](https://gist.github.com/senneco/ef2910a5b53aacdb053ebca21b10ef77)
