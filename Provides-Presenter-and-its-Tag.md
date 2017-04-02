@@ -1,9 +1,9 @@
-##Problem
+## Problem
 
 Sometimes you want to manage presenter’s creation. Sometimes you want to base the presenter tag on some rules. For example, you have an adapter. And you want to use personal presenter for each adapter item. There each presenter depends on some input data, like item id or somethings else.
 You can’t solve this issue via `@InjectPresenter` `tag`-argument, because you can’t set this argument dynamically. 
 
-##Solution
+## Solution
 
 Moxy provide `@ProvidePresenter` and `@ProvidePresenterTag` annotations. You can apply these to methods. These allow you to generate tag dynamically and use custom presenter constructor.
 
@@ -11,7 +11,7 @@ If you mark some methods with these annotations, Moxy will use these for appropr
 
 You can use both or one of these annotations in some place. Sometimes you want only dynamic tag. Sometimes you want only custom presenter creation. Sometimes both. Make what you need.
 
-##Call time
+## Call time
 
 Firstly, presenters stored in map of `tag`→`presenter instance`. Each time when called `MvpDelegate.onCreate()`, `MvpDelegate` ask this storage to get presenter for each `@InjectPresenter` field by tag. In case this storage doesn't contains presenter with required tag, it will create presenter and then will be store it with tag and will set it to `@InjectPresenter` field.
 
