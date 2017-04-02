@@ -1,4 +1,5 @@
 CounterPresenter.java:
+
 ```java
 @InjectViewState
 public class CounterPresenter extends MvpPresenter<CounterView> {
@@ -76,7 +77,8 @@ public class CounterWidget extends FrameLayout implements CounterView {
 }
 ```
 <br />
-MainActivity.java
+MainActivity.java:
+
 ```java
 public class MainActivity extends MvpAppCompatActivity {
 
