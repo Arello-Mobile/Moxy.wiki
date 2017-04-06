@@ -34,3 +34,9 @@ Currently Moxy contains few strategies. But you can create your own if you want.
 ## Usages example
 
 You can find some examples in `github-sample`, like [this](https://github.com/Arello-Mobile/Moxy/blob/master/sample-github/src/main/java/com/arellomobile/mvp/sample/github/mvp/views/SignInView.java).
+
+## Custom strategies
+
+Library couldn't contains all strategies which we can imagine. But you can make your own strategy. There are few examples of custom strategies:
+
+[AddToEndSingleByTagStateStrategy](https://gist.github.com/senneco/98a532df9915901da8065448722cef9f)
