@@ -40,3 +40,4 @@ You can find some examples in `github-sample`, like [this](https://github.com/Ar
 Library couldn't contains all strategies which we can imagine. But you can make your own strategy. There are few examples of custom strategies:
 
 [AddToEndSingleByTagStateStrategy](https://gist.github.com/senneco/98a532df9915901da8065448722cef9f)
+> Command will be added to end of commands queue. If commands queue contains commands with same tag, then existing commands will be removed.
