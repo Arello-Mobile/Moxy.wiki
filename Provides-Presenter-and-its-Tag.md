@@ -17,7 +17,7 @@ Firstly, presenters stored in map of `tag`→`presenter instance`. Each time whe
 
 `@ProvidePresenterTag` method will be called each time when `MvpDelegate.onCreate()` will be called. `@ProvidePresenter` method will be called from `MvpDelegate.onCreate()`, but only in case if `PresenterStore` will not contains presenter with required tag.
 
-##Examples
+## Examples
 
 ```java
 public class DetailsFragment extends MvpAppCompatFragment implements RepositoryView {
