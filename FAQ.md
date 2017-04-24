@@ -42,7 +42,7 @@ See [these gist](https://gist.github.com/senneco/ef2910a5b53aacdb053ebca21b10ef7
 
 ***
 
-**Problem** Perfect tips for processing getMapAsync() callback in MapFragment
+<br>**Problem**<br> Perfect tips for processing getMapAsync() callback in MapFragment
 
-**Solution**
+<br>**Solution**<br>
 https://gist.github.com/terrakok/cd080a6a0213ef7430bdd72ebe92c9ef
