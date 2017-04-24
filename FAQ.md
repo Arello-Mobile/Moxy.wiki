@@ -40,6 +40,8 @@ apt 'com.arello-mobile:moxy-compiler:0.5.4'
 <br>**Solution**<br>
 See [these gist](https://gist.github.com/senneco/ef2910a5b53aacdb053ebca21b10ef77)
 
+***
+
 **Problem** I want to inject presenter to map fragment
 
 **Solution**
