@@ -42,7 +42,7 @@ See [these gist](https://gist.github.com/senneco/ef2910a5b53aacdb053ebca21b10ef7
 
 ***
 
-**Problem** I want to inject presenter to map fragment
+**Problem** Perfect tips for processing getMapAsync() callback in MapFragment
 
 **Solution**
 https://gist.github.com/terrakok/cd080a6a0213ef7430bdd72ebe92c9ef
