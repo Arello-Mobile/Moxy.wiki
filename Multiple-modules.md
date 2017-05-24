@@ -1,5 +1,3 @@
-# Multiple modules
-
 In order to add support for multiple modules:
 1. Add `moxy-compiler` dependency to each module that uses Moxy.
 1. In each library/subproject that uses a Moxy, you must add an annotation processor argument `moxyReflectorPackage`.  
