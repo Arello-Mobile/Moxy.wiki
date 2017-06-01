@@ -30,3 +30,4 @@ What's happened here:
 [_RU_] [MVP на стероидах: заставляем робота писать код за вас](https://habrahabr.ru/company/redmadrobot/blog/305798/)<br />
 [_RU_] [Moxy. Из чего состоит и как этим пользоваться (slideshare)](http://www.slideshare.net/YuriShmakov/moxy)<br />
 [_RU_] [MVP, Moxy. Как правильно пользоваться (slideshare)](http://www.slideshare.net/YuriShmakov/mvp-moxy)<br />
+[_RU_] [Стратегии в Moxy (часть 1)](https://habrahabr.ru/company/redmadrobot/blog/325816/)<br />
