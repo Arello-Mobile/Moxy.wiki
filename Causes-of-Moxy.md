@@ -6,7 +6,7 @@ View is responsible for GUI. It’s only send user input to Presenter and show c
 Presenter is logic of GUI. It isn’t business logic. This component reacts on user input; knows which model should be used; and how and when should be View changed.
 
 ## Moxy intro
-Base your project on MVP is much symply. First, inject presenter in your view. Then inject Model to this Presenter. And that’s all. You use MVP =) This code will be much modular, scalability, testability and so more.
+Base your project on MVP is much simple. First, inject presenter in your view. Then inject Model to this Presenter. And that’s all. You use MVP =) This code will be much modular, scalability, testability and so more.
 
 But when you want to allow View recreates, then you should decide, where will be saved presenter and how restore View state. But it’s issue much routine. And then you should know, what we want of Moxy:
 
