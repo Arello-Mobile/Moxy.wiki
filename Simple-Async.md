@@ -22,6 +22,8 @@ public class MainActivity extends MvpAppCompatActivity implements HelloWorldView
 ```
 <br />
 HelloWorldPresenter.java:
+
+
 ```java
 @InjectViewState
 public class HelloWorldPresenter extends MvpPresenter<HelloWorldView> {
@@ -52,6 +54,7 @@ public class HelloWorldPresenter extends MvpPresenter<HelloWorldView> {
 ```
 <br />
 HelloWorldView.java:
+
 ```java
 public interface HelloWorldView extends MvpView {
 	void showMessage(int message);
@@ -59,5 +62,7 @@ public interface HelloWorldView extends MvpView {
 ```
 
 <details><summary>Screen video capture</summary>
+<br />
+
 ![](https://habrastorage.org/files/20e/382/b9e/20e382b9e387419fa9bc30f57ee09eb6.gif)
 </details>
