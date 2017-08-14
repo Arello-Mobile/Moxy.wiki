@@ -21,9 +21,8 @@ public class MainActivity extends MvpAppCompatActivity implements HelloWorldView
 }
 ```
 <br />
+
 HelloWorldPresenter.java:
-
-
 ```java
 @InjectViewState
 public class HelloWorldPresenter extends MvpPresenter<HelloWorldView> {
@@ -53,8 +52,8 @@ public class HelloWorldPresenter extends MvpPresenter<HelloWorldView> {
 }
 ```
 <br />
-HelloWorldView.java:
 
+HelloWorldView.java:
 ```java
 public interface HelloWorldView extends MvpView {
 	void showMessage(int message);
