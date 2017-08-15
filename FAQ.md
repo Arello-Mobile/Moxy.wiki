@@ -49,7 +49,7 @@ https://gist.github.com/terrakok/cd080a6a0213ef7430bdd72ebe92c9ef
 
 ***
 
-**Problem** <br>How can I inject presenters through Dagger 2?
+**Problem** <br>Is it possible to inject presenter using Dagger instead of @InjectPresenter?
 
 <br>**Solution**<br>
 https://github.com/Arello-Mobile/Moxy/issues/100
