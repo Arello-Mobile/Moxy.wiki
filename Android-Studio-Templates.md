@@ -57,7 +57,7 @@ Finaly print in the Package Name field yoor subpackage name (f.e. first) and pre
 <b>Attention</b> while your Android Studio upgrading all the custom templates can be delayed. In this case it is necessary to import them again
 
 
-#Links
+# Links
 
 Templates also available from other repositories in kotlin and java
 
