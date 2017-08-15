@@ -23,6 +23,7 @@ public class DetailsActivity extends MvpAppCompatActivity implements DetailsView
 }
 ```
 <br />
+
 DetailsPresenter.java:
 ```java
 @InjectViewState
@@ -37,6 +38,7 @@ public class DetailsPresenter extends MvpPresenter<DetailsView> {
 }
 ```
 <br />
+
 DetailsView.java:
 ```java
 public interface DetailsView extends MvpView {
