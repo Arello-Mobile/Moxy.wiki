@@ -42,7 +42,14 @@ See [these gist](https://gist.github.com/senneco/ef2910a5b53aacdb053ebca21b10ef7
 
 ***
 
-<br>**Problem**<br> Perfect tips for processing getMapAsync() callback in MapFragment
+**Problem** <br>Perfect tips for processing getMapAsync() callback in MapFragment
 
 <br>**Solution**<br>
 https://gist.github.com/terrakok/cd080a6a0213ef7430bdd72ebe92c9ef
+
+***
+
+**Problem** <br>How can I inject presenters through Dagger 2?
+
+<br>**Solution**<br>
+https://github.com/Arello-Mobile/Moxy/issues/100
