@@ -46,12 +46,10 @@ public class MainActivity extends MvpAppCompatActivity implements HelloWorldView
 	}
 }
 ```
-
 <br />
+
 HelloWorldPresenter.java:
-
 ```java
-
 @InjectViewState
 public class HelloWorldPresenter extends MvpPresenter<HelloWorldView> {
 	public HelloWorldPresenter() {
@@ -99,11 +97,10 @@ public class HelloWorldPresenter extends MvpPresenter<HelloWorldView> {
 }
 
 ```
-
 <br />
 
+HelloWorldView.java:
 ```java
-
 @StateStrategyType(AddToEndSingleStrategy.class)
 public interface HelloWorldView extends MvpView {
 	void showTimer();
