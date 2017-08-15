@@ -16,8 +16,8 @@ public class CounterPresenter extends MvpPresenter<CounterView> {
 }
 ```
 <br />
-CounterView.java:
 
+CounterView.java:
 ```java
 public interface CounterView extends MvpView {
 	@StateStrategyType(AddToEndSingleStrategy.class)
@@ -25,8 +25,8 @@ public interface CounterView extends MvpView {
 }
 ```
 <br />
-CounterWidget.java
 
+CounterWidget.java
 ```java
 public class CounterWidget extends FrameLayout implements CounterView {
 
@@ -77,8 +77,8 @@ public class CounterWidget extends FrameLayout implements CounterView {
 }
 ```
 <br />
-MainActivity.java:
 
+MainActivity.java:
 ```java
 public class MainActivity extends MvpAppCompatActivity {
 
