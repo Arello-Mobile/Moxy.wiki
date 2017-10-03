@@ -66,5 +66,9 @@ Error:Execution failed for task ':sample-kotlin:compileDebugJavaWithJavac'.
 <br>**Solution**<br>
 This is known kapt/gradle issue: https://youtrack.jetbrains.com/issue/KT-20341 . And there is some quick fix:
 ```
-compileOptions { incremental = false }
+android {
+    compileOptions {
+        incremental = false 
+    }
+}
 ```
