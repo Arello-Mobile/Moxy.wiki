@@ -53,3 +53,16 @@ https://gist.github.com/terrakok/cd080a6a0213ef7430bdd72ebe92c9ef
 
 <br>**Solution**<br>
 https://github.com/Arello-Mobile/Moxy/issues/100
+
+***
+
+**Problem** <br>I'm using `kotlin`, `kapt` and `plugin: 'kotlin-kapt'`. And sometimes I see some like this:
+```
+Error:(19, 140) error: cannot find symbol class MainActivity$$PresentersBinder
+Error:Execution failed for task ':sample-kotlin:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler error output for details.
+```
+
+<br>**Solution**<br>
+This is known kapt/gradle issue: https://youtrack.jetbrains.com/issue/KT-20341 . And there is some quick fix:
+`compileOptions { incremental = false }`
