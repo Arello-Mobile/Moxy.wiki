@@ -11,6 +11,7 @@ Check your Presenter is annotated with `@InjectViewState`. If you don't want thi
 <br>**Solution**<br>
 * Check Presenter has public default constructor<br>
 * Check Annotation Processor is enabled 
+* Check you use the same method for **all** annotation processors. In build.gradle file should be only one of words: `annotationProcessor`, `apt`, `kapt`  
 * Check class, that contains it's field, calls `MvpDelegate` methods. `MvpDelegate.onCreate(Bundle)` is required for presenter injection. (Or it can be inherited from MvpFragment or MvpActivity)
 
 ***
