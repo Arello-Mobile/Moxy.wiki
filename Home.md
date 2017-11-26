@@ -25,6 +25,7 @@ What's happened here:
 [_EN_] [MVP on steroids - how we force the robot to write code for you](https://medium.com/@xanderblinov/mvp-on-steroids-how-we-force-the-robot-to-write-code-for-you-56fbc8ecefce#.5btn77voh)<br />
 
 [_RU_] [Moxy — реализация MVP под Android с щепоткой магии](https://habrahabr.ru/post/276189/)<br />
+[_RU_] [Android в лицах - про Moxy](https://www.youtube.com/watch?v=eZyoJkmxGHE&t=)<br />
 [_RU_] [Moxy. Из чего состоит и как этим пользоваться (youtube)](https://www.youtube.com/watch?v=KZ0j2K9VAf8)<br />
 [_RU_] [Moxy. Как правильно пользоваться? (youtube)](https://www.youtube.com/watch?v=KoYX-6CYi3Q)<br />
 [_RU_] [MVP на стероидах: заставляем робота писать код за вас](https://habrahabr.ru/company/redmadrobot/blog/305798/)<br />
